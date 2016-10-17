@@ -16,7 +16,8 @@ The default response is JSON, but you can easily switch to XML by appending .xml
 
     http://$DOMAIN/api/datum/$datumID
 
-The list of the digital assets is provided in the retrieval of a dataset. The get datum call returns the metadata for a digital data. The download path for a specific digital asset is: http://localhost:8080/download/download?datumId=$datumID&datasetId=$datasetID
+The list of the digital assets is provided in the retrieval of a dataset. The get datum call returns the metadata for a digital data. The download path for a specific digital asset is: 
+    http://$DOMAIN/download/download?datumId=$datumID&datasetId=$datasetID
 
 API calls for creation, upload, update of Datasets and Digital Assets is not active at this stage. If you would like to use this application and need these calls, drop [me](mailto:ab@ais.al) a line.
 
